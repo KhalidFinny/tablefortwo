@@ -1,0 +1,63 @@
+{
+    "$schema": "https://biomejs.dev/schemas/2.6.11/schema.json",
+    "files": {
+        "includes": ["src/**/*.ts", "src/**/*.tsx", "*.json", "*.mjs"]
+    },
+    "formatter": {
+        "enabled": true,
+        "indentStyle": "space",
+        "indentWidth": 4,
+        "lineWidth": 140
+    },
+    "linter": {
+        "enabled": true,
+        "rules": {
+            "recommended": true,
+            "a11y": {
+                "noStaticElementInteractions": "off",
+                "useKeyWithClickEvents": "off"
+            },
+            "style": {
+                "noNonNullAssertion": "off"
+            }
+        }
+    },
+    "assist": {
+        "enabled": true,
+        "actions": {
+            "source": {
+                "organizeImports": "on"
+            }
+        }
+    },
+    "overrides": [
+        {
+            "includes": ["src/features/game/components/table/game-stage.tsx"],
+            "linter": {
+                "rules": {
+                    "a11y": {
+                        "useSemanticElements": "off",
+                        "noNoninteractiveTabindex": "off"
+                    }
+                }
+            }
+        },
+        {
+            "includes": ["src/shared/components/base/**", "src/shared/components/foundations/**", "src/shared/utils/is-react-component.ts"],
+            "linter": {
+                "rules": {
+                    "a11y": {
+                        "noSvgWithoutTitle": "off",
+                        "noRedundantAlt": "off"
+                    },
+                    "performance": {
+                        "noImgElement": "off"
+                    },
+                    "suspicious": {
+                        "noExplicitAny": "off"
+                    }
+                }
+            }
+        }
+    ]
+}

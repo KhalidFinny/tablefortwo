@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Table for Two</title>
+  <rect width="64" height="64" rx="14" fill="#D92D20"/>
+  <path d="M13 13 L29 29 M29 13 L13 29" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="45" cy="45" r="10" fill="none" stroke="#FEE4E2" stroke-width="6"/>
+</svg>
